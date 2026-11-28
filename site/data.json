@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-09",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-28",
  "segments": [
   {
    "id": "yes40",
@@ -477,22 +477,22 @@
    "id": "yes41",
    "label": "Yes on 41",
    "camp": "anti",
-   "reported_total": 58376446,
+   "reported_total": 59001446,
    "committees": [
     {
      "id": "1488423",
      "name": "Yes on 41 - Californians for Transparency and Accountability",
-     "reported_total": 58376446
+     "reported_total": 59001446
     }
    ],
-   "itemized_total": 58376408,
-   "contributions": 16,
+   "itemized_total": 59001408,
+   "contributions": 17,
    "donor_count": 4,
    "top_donors": [
     {
      "name": "BUILDING A BETTER CALIFORNIA",
-     "amount": 58350000,
-     "n": 13,
+     "amount": 58975000,
+     "n": 14,
      "type": "Committee",
      "place": "San Rafael, CA",
      "drill": "bbc"
@@ -524,7 +524,7 @@
    "top_places": [
     {
      "place": "San Rafael, CA",
-     "amount": 58350000
+     "amount": 58975000
     },
     {
      "place": "San Marcos, CA",
@@ -536,10 +536,10 @@
     }
    ],
    "by_state": {
-    "California": 58376408
+    "California": 59001408
    },
    "by_type": {
-    "Committee": 58376308,
+    "Committee": 59001308,
     "Individual": 100
    }
   },
@@ -547,22 +547,22 @@
    "id": "yes42",
    "label": "Yes on 42",
    "camp": "anti",
-   "reported_total": 159277037,
+   "reported_total": 159377037,
    "committees": [
     {
      "id": "1488418",
      "name": "Yes on 42 - Protect Retirement & Life Savings",
-     "reported_total": 159277037
+     "reported_total": 159377037
     }
    ],
-   "itemized_total": 159277037,
-   "contributions": 25,
+   "itemized_total": 159377037,
+   "contributions": 26,
    "donor_count": 4,
    "top_donors": [
     {
      "name": "BUILDING A BETTER CALIFORNIA",
-     "amount": 159100000,
-     "n": 22,
+     "amount": 159200000,
+     "n": 23,
      "type": "Committee",
      "place": "San Rafael, CA",
      "drill": "bbc"
@@ -592,7 +592,7 @@
    "top_places": [
     {
      "place": "San Rafael, CA",
-     "amount": 159100000
+     "amount": 159200000
     },
     {
      "place": "Sacramento, CA",
@@ -604,10 +604,10 @@
     }
    ],
    "by_state": {
-    "California": 159277037
+    "California": 159377037
    },
    "by_type": {
-    "Committee": 159277037
+    "Committee": 159377037
    }
   }
  ],
@@ -615,11 +615,11 @@
   "name": "Building a Better California",
   "filer_id": "1486767",
   "raised": 398532002,
-  "spent": 396608484,
+  "spent": 397333484,
   "spent_to": {
    "other": 20658484,
-   "yes41": 58350000,
-   "yes42": 159100000,
+   "yes41": 58975000,
+   "yes42": 159200000,
    "no40": 158500000
   },
   "itemized_total": 398532002,
