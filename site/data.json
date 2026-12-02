@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-09",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "segments": [
   {
    "id": "yes40",
@@ -297,12 +297,12 @@
    "id": "no40",
    "label": "No on 40",
    "camp": "anti",
-   "reported_total": 170704496,
+   "reported_total": 170701578,
    "committees": [
     {
      "id": "1492108",
      "name": "No on Prop 40 - Doctors, Teachers, Small Businesses...",
-     "reported_total": 158740186
+     "reported_total": 158737268
     },
     {
      "id": "1486695",
@@ -320,7 +320,7 @@
      "reported_total": 400000
     }
    ],
-   "itemized_total": 170704496,
+   "itemized_total": 170701578,
    "contributions": 47,
    "donor_count": 15,
    "top_donors": [
@@ -403,7 +403,7 @@
     },
     {
      "name": "PLANNED PARENTHOOD AFFILIATES OF CALIFORNIA VOTES PAC",
-     "amount": 34497,
+     "amount": 31580,
      "n": 2,
      "type": "Committee",
      "place": "Sacramento, CA"
@@ -448,7 +448,7 @@
     },
     {
      "place": "Sacramento, CA",
-     "amount": 692245
+     "amount": 689327
     },
     {
      "place": "Chicago, IL",
@@ -464,11 +464,11 @@
     }
    ],
    "by_state": {
-    "California": 170404496,
+    "California": 170401578,
     "Out of state": 300000
    },
    "by_type": {
-    "Committee": 160101749,
+    "Committee": 160098831,
     "Business or group": 5302748,
     "Individual": 5300000
    }
