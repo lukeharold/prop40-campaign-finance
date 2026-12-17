@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-09",
- "as_of": "2026-12-16",
+ "updated": "2026-12-08",
+ "as_of": "2026-12-17",
  "segments": [
   {
    "id": "yes40",
    "label": "Yes on 40 / No on 41 and 42",
    "camp": "pro",
-   "reported_total": 34762210,
+   "reported_total": 35967285,
    "committees": [
     {
      "id": "1484470",
      "name": "Yes on 40 - Billionaire Tax Now - No on 41 & 42 (SEIU-UHW)",
-     "reported_total": 33167631
+     "reported_total": 34372706
     },
     {
      "id": "1497412",
@@ -24,8 +24,8 @@
      "reported_total": 583579
     }
    ],
-   "itemized_total": 34840833,
-   "contributions": 527,
+   "itemized_total": 36045908,
+   "contributions": 530,
    "donor_count": 288,
    "top_donors": [
     {
@@ -38,8 +38,8 @@
     },
     {
      "name": "SEIU United Health Care Workers West  Political Issues Committee",
-     "amount": 8041704,
-     "n": 19,
+     "amount": 9246778,
+     "n": 22,
      "type": "Committee",
      "place": "Sacramento, CA",
      "note": "Union treasury or union committee; its money comes from member dues and isn't itemized further."
@@ -239,7 +239,7 @@
     },
     {
      "place": "Sacramento, CA",
-     "amount": 8811798
+     "amount": 10016873
     },
     {
      "place": "Oakland, CA",
@@ -283,11 +283,11 @@
     }
    ],
    "by_state": {
-    "California": 34634273,
+    "California": 35839348,
     "Out of state": 206560
    },
    "by_type": {
-    "Committee": 33440602,
+    "Committee": 34645677,
     "Individual": 1177321,
     "Business or group": 214536,
     "Party": 8375
