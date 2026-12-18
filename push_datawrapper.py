@@ -41,7 +41,8 @@ def as_of(s):
     from datetime import date
     d = date.fromisoformat(s.get("as_of") or s["updated"])
     mon = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."][d.month - 1]
-    return f"Data as of {mon} {d.day}, {d.year}, from the state's daily Cal-Access snapshot."
+    # The tracker was retired Dec. 18, 2026; the daily update is turned off.
+    return f"Data as of {mon} {d.day}, {d.year}. No longer updated."
 
 
 def notes(s):

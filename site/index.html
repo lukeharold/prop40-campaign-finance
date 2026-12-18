@@ -204,7 +204,7 @@
 <main>
   <h1>California's billionaire tax and the two propositions designed to defeat it</h1>
   <p class="dek">A look at the campaign contributions for and against Props. 40, 41 and 42 in the Nov. 3, 2026, election. The outcome depends not only on which ones win a majority of voters, but also on which gets the most yes votes.</p>
-  <p class="meta" id="meta"></p>
+  <p class="meta" id="meta">Data as of Dec. 18, 2026. This page is no longer updated.</p>
 
   <nav class="tabs" role="tablist" aria-label="Views">
     <button class="tab" role="tab" type="button" data-tab="overview" aria-selected="true">Overview</button>
@@ -250,7 +250,7 @@
   </section>
 
   <footer>
-    <p><b>About the data.</b> From the California Secretary of State's Cal-Access campaign finance database, updated daily. Slice totals come from each committee's reported contributions in forms 460 and 497. Donor lists typically use itemized contributions of $100 or more. Amounts are money raised, not money spent.</p>
+    <p><b>About the data.</b> From the California Secretary of State's Cal-Access campaign finance database, as of Dec. 18, 2026. This page is no longer updated. Slice totals come from each committee's reported contributions in forms 460 and 497. Donor lists typically use itemized contributions of $100 or more. Amounts are money raised, not money spent.</p>
     <p>Donors are grouped by their names as they appear in the data, so spelling variants may appear separately. Locations are the addresses donors report, which for organizations and some individuals is an office.</p>
     <p>Reporting by Luke Harold. Coding by Claude. Source: <a href="https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals">California Secretary of State</a>.</p>
   </footer>
@@ -655,7 +655,6 @@
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => {
       data = d;
-      $("#meta").textContent = `Data as of ${prettyDate(d.as_of || d.updated)}, from the state's daily Cal-Access snapshot. Filings made later in the day appear the next day.`;
       renderChart();
       const start = location.hash.slice(1);
       if (start === "search") showTab("search");

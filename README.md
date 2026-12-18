@@ -1,5 +1,7 @@
 # The billionaire tax fight: Props 40, 41 and 42
 
+**Archived.** Data is current as of Dec. 18, 2026, and the project is no longer updated. The daily GitHub Actions update is turned off; the page and charts stay up with the final data.
+
 Campaign finance for California's November 2026 billionaire tax measure
 (Prop 40) and the two linked measures (Props 41 and 42), built from the
 Secretary of State's Cal-Access raw data export.
